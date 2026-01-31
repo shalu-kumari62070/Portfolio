@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+body {
+  background-color: #020617; /* whole page background */
+  color: #E5E7EB;            /* default text color */
+  font-family: 'Inter', sans-serif;
+}
